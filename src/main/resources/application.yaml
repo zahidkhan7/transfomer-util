@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: transformer-util
+server:
+  port: 8092	
+opr:
+  file:
+    path: C:\\Zahid\\Professional\\ADCB_PROJECT\\POC_PROJECTS\\Codebase\\testData
